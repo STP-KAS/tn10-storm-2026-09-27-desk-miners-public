@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Part of [tn-master](https://github.com/STP-KAS/tn-master)**, the map of every TN10 storm. Renamed on 11 Oct 2026 from `grok-desk-tn10`; old links redirect here.
 >
 > ← previous storm: [tn10-storm-2026-09-26-verdict](https://github.com/STP-KAS/tn10-storm-2026-09-26-verdict) | next storm: [tn10-storm-2026-10-01](https://github.com/STP-KAS/tn10-storm-2026-10-01) →
@@ -113,3 +117,12 @@ At the end of this session the supervisor was stopped and no `kaspa-miner` proce
 5. Stop by creating `C:\kaspa-tn10-miner\STOP`. Within about 30 seconds it kills only the miner PIDs it started. Do not create a startup task or a service unless asked. Do not start the local Windows kaspad.
 
 Logs are `C:\kaspa-tn10-miner\miner1.log` through `miner20.log` (stderr). The supervisor writes `supervisor.log`. Live PIDs are `miner-pids.txt`.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
